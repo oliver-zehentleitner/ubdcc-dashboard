@@ -50,7 +50,7 @@ jobs:
           python3 -m pip install --quiet "keep-the-why-dashboard>=0.2.1"
           ktw-dashboard --export docs/keep-the-why-dashboard .
           test -s docs/keep-the-why-dashboard/index.html
-      - uses: actions/upload-pages-artifact@fc324d3547104276b827a68afc52ff2a11cc49c9 # v5.0.0
+      - uses: actions/upload-pages-artifact@184611a949513b20f61dfa428290541c8711cfdf # v5.0.1
         with:
           path: docs
 
